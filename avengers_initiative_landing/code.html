@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Avengers Universe | Initiative HQ</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d7191f",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#211111",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .hud-border {
+            position: relative;
+            border: 1px solid rgba(215, 25, 31, 0.3);
+        }
+        .hud-border::before, .hud-border::after {
+            content: '';
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            border-color: #d7191f;
+            border-style: solid;
+        }
+        .hud-border::before {
+            top: -1px;
+            left: -1px;
+            border-width: 2px 0 0 2px;
+        }
+        .hud-border::after {
+            bottom: -1px;
+            right: -1px;
+            border-width: 0 2px 2px 0;
+        }
+        .metallic-text {
+            background: linear-gradient(to bottom, #ffffff 0%, #d7191f 50%, #7a0e11 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 0 10px rgba(215, 25, 31, 0.5));
+        }
+        .cosmic-bg {
+            background: radial-gradient(circle at center, #2d1111 0%, #1a0808 50%, #000000 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 overflow-x-hidden">
+<div class="relative min-h-screen flex flex-col cosmic-bg">
+<!-- HUD Overlay Elements -->
+<div class="pointer-events-none absolute inset-0 overflow-hidden z-10 opacity-40">
+<div class="absolute top-10 left-10 w-32 h-32 border-l border-t border-primary/40"></div>
+<div class="absolute top-10 right-10 w-32 h-32 border-r border-t border-primary/40"></div>
+<div class="absolute bottom-24 left-10 w-32 h-32 border-l border-b border-primary/40"></div>
+<div class="absolute bottom-24 right-10 w-32 h-32 border-r border-b border-primary/40"></div>
+<div class="absolute top-1/2 left-4 -translate-y-1/2 flex flex-col gap-4">
+<div class="h-20 w-[1px] bg-primary/20"></div>
+<div class="h-2 w-2 rounded-full bg-primary/60"></div>
+<div class="h-20 w-[1px] bg-primary/20"></div>
+</div>
+</div>
+<!-- Top Header Navigation -->
+<header class="relative z-20 flex items-center justify-between p-4 bg-background-dark/80 backdrop-blur-md border-b border-primary/20">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-3xl">token</span>
+<h2 class="text-slate-100 text-lg font-bold tracking-widest uppercase">S.H.I.E.L.D.</h2>
+</div>
+<button class="flex items-center justify-center size-10 rounded-lg bg-primary/10 border border-primary/30 text-primary">
+<span class="material-symbols-outlined">person</span>
+</button>
+</header>
+<!-- Main Hero Content -->
+<main class="flex-1 flex flex-col items-center justify-center px-6 py-12 text-center relative z-20">
+<!-- 3D Style Rotating Logo Placeholder -->
+<div class="relative mb-8 w-48 h-48 flex items-center justify-center">
+<div class="absolute inset-0 rounded-full border-2 border-dashed border-primary/20"></div>
+<div class="absolute inset-4 rounded-full border border-primary/40"></div>
+<div class="text-primary text-8xl font-black drop-shadow-[0_0_15px_rgba(215,25,31,0.8)]">A</div>
+<div class="absolute -bottom-2 px-3 py-1 bg-primary text-[10px] font-bold tracking-[0.2em] rounded uppercase">Initiative Active</div>
+</div>
+<div class="flex flex-col gap-4 mb-12">
+<h1 class="text-slate-100 text-5xl font-black leading-tight tracking-tighter italic uppercase metallic-text">
+                    AVENGERS<br/>UNIVERSE
+                </h1>
+<p class="text-slate-400 text-sm max-w-xs mx-auto leading-relaxed border-l-2 border-primary/50 pl-4 text-left">
+                    Access tactical data for Earth's Mightiest Heroes. Synchronizing global defense protocols...
+                </p>
+</div>
+<a class="hud-border group relative flex items-center justify-center min-w-[280px] h-16 bg-primary/10 hover:bg-primary/20 transition-all duration-300" href="#">
+<span class="relative z-10 text-slate-100 font-bold tracking-[0.15em] uppercase text-sm">Enter the Avengers Initiative</span>
+<div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity bg-primary/5"></div>
+</a>
+</main>
+<!-- Personnel Carousel Section -->
+<section class="relative z-20 py-8">
+<h4 class="text-primary/60 text-[10px] font-black leading-normal tracking-[0.3em] px-6 mb-4 uppercase text-left flex items-center gap-2">
+<span class="w-2 h-2 bg-primary rounded-full inline-block"></span> 
+                Active Personnel
+            </h4>
+<div class="flex w-full overflow-x-auto no-scrollbar px-6 pb-4">
+<div class="flex flex-row items-start justify-start gap-4">
+<div class="flex flex-col gap-2 w-28 group">
+<div class="w-full aspect-[3/4] bg-primary/10 rounded border border-primary/20 overflow-hidden relative">
+<div class="absolute inset-0 bg-cover bg-center grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="Portrait of Iron Man in armor" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDXQwDtueG_Qft1luMoQtYYkHmSgvFnbupuj7U7hTzweWaddcyoJn3oFOPc_VDSX9fB0XtahmwkAgBRXy-yFhr-MkuENsvBgA1pezhSsFxXCCYJeykDvGJRGYLMaXU00PZzdemtqIMi5Gm7N6tbkteDrV7B-sLpALt4ydgXAyS443SeTnOtT7HlvcckbCtMKSzwMhhSSSlgahpyDsEyZMaGrLWQC0IA99GVvyvPUWZ2qaBkO6U66M8iacfigK8NI25iCrJUqF2kFCw')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark to-transparent"></div>
+</div>
+<p class="text-slate-100 text-[11px] font-bold tracking-wider uppercase">Stark, Tony</p>
+</div>
+<div class="flex flex-col gap-2 w-28 group">
+<div class="w-full aspect-[3/4] bg-primary/10 rounded border border-primary/20 overflow-hidden relative">
+<div class="absolute inset-0 bg-cover bg-center grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="Portrait of Captain America with shield" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAhy1kwCVjHQWkQHCovm3nbVH7_BUOackGLI8qbVDDpzQuBV_lIraLvH4j6FkRdFVnlpUc9h-SYgXGoQm3KH8AykSc0K3jkUhYbKidZEzlRS4EI79u8n1TzJ0hfpqVLpECJQHEUuKANrQy2QyIJf5ojoDCZ7roUFfU4eaGTxvnwcW0p3MpQ3D3h_tiZVS8G-xsMjgLq9UIDeGVVEBuNbI5W6WJBxNUiqUOsx9w7rc1X9vlI1SenJPcYkt0WKXDAU2LtGOAoVzkqDlc')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark to-transparent"></div>
+</div>
+<p class="text-slate-100 text-[11px] font-bold tracking-wider uppercase">Rogers, Steve</p>
+</div>
+<div class="flex flex-col gap-2 w-28 group">
+<div class="w-full aspect-[3/4] bg-primary/10 rounded border border-primary/20 overflow-hidden relative">
+<div class="absolute inset-0 bg-cover bg-center grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="Portrait of Thor with Mjolnir" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAk9wnUseaYmnuouxGb5JeOR-SnAQT-Fh-CHHxs3iXP7nEo9ocTyVxyQ-mmGCcfFnTyjLu7b4BY5je2TpUsWKb-h-3hJMR8VyIneLesI1nSi3AQSKiMZhAdquuCao4js2PbSrINYU3l6piAmCsbn2t57CAThtlemThIW-nCtwj29wmo6iTRNyVqFC2vyYX-qD8tIKIzkkLcOj-JhLgsYgOLMUrQJAxVgWhsTl-HRAjYqu9Lae4J28ioIrU42Giux-aTxR03QIKTeis')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark to-transparent"></div>
+</div>
+<p class="text-slate-100 text-[11px] font-bold tracking-wider uppercase">Odinson, Thor</p>
+</div>
+<div class="flex flex-col gap-2 w-28 group">
+<div class="w-full aspect-[3/4] bg-primary/10 rounded border border-primary/20 overflow-hidden relative">
+<div class="absolute inset-0 bg-cover bg-center grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="Portrait of Natasha Romanoff" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB9dxkXhi3RnPdeg_VfcZIjjYihaH4G70rr0pO-exRZo4DwQJSjEjg4TACnkeG97MErXtw3dmmtuMb0thI-Vrmft-AnONpzG7zCTHg59o99UuXnwgpHgm7IYN1_HDSjcbMvUO8uzcYMQeNziaxcFiOm1VoT-gNTW8gUSm0HQ9Pt-ry4NpSBBMI7LKWWgIEtEKGJA6LVdX-mMQWZ6A5bkyJz-fffWqKz2-HTCQWLUn5hOWL9ijMulpSopt77JkWBurCRXwOfIdik1Ak')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark to-transparent"></div>
+</div>
+<p class="text-slate-100 text-[11px] font-bold tracking-wider uppercase">Romanoff, Nat</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Bottom Navigation Bar -->
+<nav class="relative z-30 flex gap-2 border-t border-primary/20 bg-background-dark/90 backdrop-blur-xl px-4 pb-6 pt-3 mt-auto">
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">grid_view</span>
+<p class="text-[10px] font-bold uppercase tracking-widest">HQ</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-500 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">shield</span>
+<p class="text-[10px] font-bold uppercase tracking-widest">Heroes</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-500 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<p class="text-[10px] font-bold uppercase tracking-widest">Intel</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-500 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">database</span>
+<p class="text-[10px] font-bold uppercase tracking-widest">Archives</p>
+</a>
+</nav>
+<!-- HUD Corner Tech Detail -->
+<div class="fixed bottom-24 right-4 z-40 flex flex-col items-end gap-1 pointer-events-none">
+<div class="text-[8px] font-mono text-primary uppercase opacity-60">System: Online</div>
+<div class="text-[8px] font-mono text-primary uppercase opacity-60">Location: New York</div>
+<div class="w-16 h-[2px] bg-primary/30"></div>
+</div>
+</div>
+<style>
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</body></html>

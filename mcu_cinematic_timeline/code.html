@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MCU Archive - Timeline</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d7191f",
+                        "accent-cyan": "#00f2ff",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#120808",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+            background-color: #120808;
+            background-image: 
+                radial-gradient(circle at 50% 50%, rgba(215, 25, 31, 0.05) 0%, transparent 50%),
+                radial-gradient(circle at 10% 20%, rgba(0, 242, 255, 0.03) 0%, transparent 40%);
+        }
+        .timeline-line {
+            background: linear-gradient(180deg, #d7191f 0%, #00f2ff 50%, #d7191f 100%);
+        }
+        .hud-border {
+            border: 1px solid rgba(0, 242, 255, 0.2);
+            box-shadow: 0 0 15px rgba(0, 242, 255, 0.1);
+        }
+        .glass-panel {
+            background: rgba(33, 17, 17, 0.8);
+            backdrop-filter: blur(8px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen">
+<!-- HUD Header -->
+<header class="sticky top-0 z-50 glass-panel border-b border-primary/20 p-4">
+<div class="flex items-center justify-between max-w-md mx-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl">shield</span>
+<div>
+<h1 class="text-lg font-bold uppercase tracking-tighter leading-none">MCU_ARCHIVE</h1>
+<p class="text-[10px] text-accent-cyan font-mono uppercase tracking-[0.2em]">System Status: Online</p>
+</div>
+</div>
+<button class="size-10 rounded-full border border-accent-cyan/30 flex items-center justify-center text-accent-cyan">
+<span class="material-symbols-outlined">search</span>
+</button>
+</div>
+<!-- Phase Navigation -->
+<nav class="flex mt-4 border border-white/10 rounded-lg overflow-hidden max-w-md mx-auto bg-black/20">
+<button class="flex-1 py-2 text-xs font-bold uppercase tracking-widest bg-primary text-white">Phase 1</button>
+<button class="flex-1 py-2 text-xs font-bold uppercase tracking-widest text-slate-400 hover:text-white border-x border-white/10">Phase 2</button>
+<button class="flex-1 py-2 text-xs font-bold uppercase tracking-widest text-slate-400 hover:text-white">Phase 3</button>
+</nav>
+</header>
+<!-- Stats HUD -->
+<section class="p-4 grid grid-cols-3 gap-2 max-w-md mx-auto">
+<div class="hud-border bg-black/40 rounded-lg p-3 flex flex-col items-center justify-center text-center">
+<span class="text-[10px] uppercase text-accent-cyan/70 font-bold mb-1">Movies</span>
+<span class="text-xl font-bold text-white">22</span>
+</div>
+<div class="hud-border bg-black/40 rounded-lg p-3 flex flex-col items-center justify-center text-center">
+<span class="text-[10px] uppercase text-accent-cyan/70 font-bold mb-1">Runtime</span>
+<span class="text-xl font-bold text-white">2.9k<span class="text-xs ml-0.5">m</span></span>
+</div>
+<div class="hud-border bg-black/40 rounded-lg p-3 flex flex-col items-center justify-center text-center">
+<span class="text-[10px] uppercase text-accent-cyan/70 font-bold mb-1">Impact</span>
+<span class="text-xl font-bold text-white">$22B</span>
+</div>
+</section>
+<!-- Timeline Container -->
+<main class="relative px-4 pb-24 max-w-md mx-auto">
+<!-- Vertical Line -->
+<div class="absolute left-8 top-0 bottom-0 w-[2px] timeline-line opacity-30"></div>
+<div class="space-y-12 relative">
+<!-- Movie Item: Iron Man -->
+<div class="relative flex gap-6 group">
+<div class="relative z-10">
+<div class="size-8 rounded-full bg-primary border-4 border-background-dark flex items-center justify-center shadow-[0_0_15px_rgba(215,25,31,0.5)]">
+<span class="material-symbols-outlined text-[14px] text-white">bolt</span>
+</div>
+</div>
+<div class="flex-1">
+<div class="mb-2">
+<span class="text-[10px] font-bold text-primary uppercase tracking-widest">May 2008</span>
+<h3 class="text-xl font-bold text-white leading-tight">Iron Man</h3>
+</div>
+<div class="relative group cursor-pointer">
+<div class="absolute -inset-1 bg-gradient-to-r from-primary to-accent-cyan rounded-xl blur opacity-25 group-hover:opacity-60 transition duration-500"></div>
+<div class="relative glass-panel hud-border rounded-xl overflow-hidden">
+<img class="w-full h-40 object-cover opacity-80 group-hover:opacity-100 transition duration-500" data-alt="Golden and red metallic armor chest piece close up" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlysRf291h3DJSmT3kd_VhrFQ_xlgcSUlTjrdZGCOkoNKNeDVwxrPuBb41sq6_6A-QXzZze_qOE8nBngvpIIZzGPBIcdkdIcHblPAJz-fBeQm46Lw02nqShqQvXpVD7ca5kywK4wRT73v1FK4edKH6ifIfwlFaCk7qy73xzAHYg5x7Ck_yKYRDaGuRi2GD8TLDAN19n3lBozudBJxVkk5mpbnphyqI0DR0JilLA56cceZkv3xWxmSfAnuSFtzBGbh1vblpg1K9X0g"/>
+<div class="p-4 bg-gradient-to-t from-background-dark to-transparent">
+<p class="text-sm text-slate-300 line-clamp-2">Tony Stark creates a weaponized suit of armor to fight evil after being held captive in an Afghan cave.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Movie Item: Thor -->
+<div class="relative flex gap-6 group">
+<div class="relative z-10">
+<div class="size-8 rounded-full bg-accent-cyan border-4 border-background-dark flex items-center justify-center shadow-[0_0_15px_rgba(0,242,255,0.5)]">
+<span class="material-symbols-outlined text-[14px] text-black font-bold">flash_on</span>
+</div>
+</div>
+<div class="flex-1">
+<div class="mb-2">
+<span class="text-[10px] font-bold text-accent-cyan uppercase tracking-widest">May 2011</span>
+<h3 class="text-xl font-bold text-white leading-tight">Thor</h3>
+</div>
+<div class="relative group cursor-pointer">
+<div class="absolute -inset-1 bg-gradient-to-r from-accent-cyan to-primary rounded-xl blur opacity-25 group-hover:opacity-60 transition duration-500"></div>
+<div class="relative glass-panel hud-border rounded-xl overflow-hidden">
+<img class="w-full h-40 object-cover opacity-80 group-hover:opacity-100 transition duration-500" data-alt="Ancient mythological hammer resting on a dark rock with lightning" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2K1tJZE6mXF-ern6j6SJn8UwwxKH0aaEGGbARVBcqTxDyrsC7UqZRg014yBQxxsGW3E8ssTRRK4RcY3juIYllNLHq0m4yQflWIqXFraJdQ849r1x8FFfp-lUqa6MHf_o9cErf3j9b7Y-JfPYWW-fHaJ8EIfv3V0tWvmo70paHmxCTOvO_ip7vx5ay_blhaV7Tl4Fe_ys5szu6-9zKlmoC4YPGVIRlSz_ldT3SeH7AHRagV1kPw8JJt1RoCEABPuvasW_E8VdG_WU"/>
+<div class="p-4 bg-gradient-to-t from-background-dark to-transparent">
+<p class="text-sm text-slate-300 line-clamp-2">The powerful but arrogant god Thor is cast out of Asgard to live amongst humans on Earth.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Movie Item: Avengers -->
+<div class="relative flex gap-6 group">
+<div class="relative z-10">
+<div class="size-8 rounded-full bg-primary border-4 border-background-dark flex items-center justify-center shadow-[0_0_15px_rgba(215,25,31,0.5)]">
+<span class="material-symbols-outlined text-[14px] text-white font-bold">group</span>
+</div>
+</div>
+<div class="flex-1">
+<div class="mb-2">
+<span class="text-[10px] font-bold text-primary uppercase tracking-widest">May 2012</span>
+<h3 class="text-xl font-bold text-white leading-tight">The Avengers</h3>
+</div>
+<div class="relative group cursor-pointer">
+<div class="absolute -inset-1 bg-gradient-to-r from-primary to-accent-cyan rounded-xl blur opacity-40 group-hover:opacity-80 transition duration-500"></div>
+<div class="relative glass-panel hud-border rounded-xl overflow-hidden">
+<img class="w-full h-40 object-cover opacity-80 group-hover:opacity-100 transition duration-500" data-alt="Team of heroes silhouettes against a New York city skyline" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFfOSKPXZJ1jUlhDO7jaIfdJnvSCwYolaEvIPDKoAkJb6C8-pDP53cx4RULDdcU-hEGpSNdGaKMqX0_P88CUrFgpLmjW54b8uKhUG4p9basxvYsN8Pl_FgaEr6H2TbstywqBWKuHr1kUTGS6UUtXfr_jc7tKycwRzR8SvKh2ekKdhn-NPpW_d0vnT4xRWFcgZ_GhRX09mtpIza6uWIYNgcFlN1wxixYMLJWRNMcRluJ0WTLNYoLyfVoxHWOfcyg4RedY-IYFhqaCI"/>
+<div class="p-4 bg-gradient-to-t from-background-dark to-transparent">
+<p class="text-sm text-slate-300 line-clamp-2">Nick Fury is compelled to launch the Avengers Initiative when Loki poses a threat to Earth.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Movie Item: Civil War -->
+<div class="relative flex gap-6 group">
+<div class="relative z-10">
+<div class="size-8 rounded-full bg-accent-cyan border-4 border-background-dark flex items-center justify-center shadow-[0_0_15px_rgba(0,242,255,0.5)]">
+<span class="material-symbols-outlined text-[14px] text-black font-bold">swords</span>
+</div>
+</div>
+<div class="flex-1">
+<div class="mb-2">
+<span class="text-[10px] font-bold text-accent-cyan uppercase tracking-widest">May 2016</span>
+<h3 class="text-xl font-bold text-white leading-tight">Captain America: Civil War</h3>
+</div>
+<div class="relative group cursor-pointer">
+<div class="absolute -inset-1 bg-gradient-to-r from-primary to-accent-cyan rounded-xl blur opacity-25 group-hover:opacity-60 transition duration-500"></div>
+<div class="relative glass-panel hud-border rounded-xl overflow-hidden">
+<img class="w-full h-40 object-cover opacity-80 group-hover:opacity-100 transition duration-500" data-alt="Cracked metallic shield and iron mask facing each other" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAM0A0DsUqCkkh4hFXdg40aKKQpHnA5aHnTMb81qzW3XWWaoAXBr1SV0ek6hKjWWnmzoobOmAB_99pCGarY1mh9cro3aArLlvwoxX1K_JJurDH4afdjpJFyjFVGgcET0rE-pRfoSnP0jWwu6ThYRQaSpP84f-W966Wh-D2_nQLUhrl1fIM4ky8nDXrEdUtihuczCRF9btEKLhK8zh-SweVbObIGsCtCCIvjzQ2mlVr8P0yMYngazALsPGtiYb8rzuEZLeVZQpTEMes"/>
+<div class="p-4 bg-gradient-to-t from-background-dark to-transparent">
+<p class="text-sm text-slate-300 line-clamp-2">Political involvement in the Avengers' affairs causes a rift between Captain America and Iron Man.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Movie Item: Endgame -->
+<div class="relative flex gap-6 group">
+<div class="relative z-10">
+<div class="size-8 rounded-full bg-primary border-4 border-background-dark flex items-center justify-center shadow-[0_0_15px_rgba(215,25,31,1)]">
+<span class="material-symbols-outlined text-[14px] text-white font-bold">all_inclusive</span>
+</div>
+</div>
+<div class="flex-1">
+<div class="mb-2">
+<span class="text-[10px] font-bold text-primary uppercase tracking-widest">April 2019</span>
+<h3 class="text-xl font-bold text-white leading-tight">Avengers: Endgame</h3>
+</div>
+<div class="relative group cursor-pointer">
+<div class="absolute -inset-1 bg-gradient-to-r from-primary via-purple-600 to-accent-cyan rounded-xl blur opacity-50 group-hover:opacity-100 transition duration-500"></div>
+<div class="relative glass-panel hud-border rounded-xl overflow-hidden">
+<img class="w-full h-40 object-cover opacity-80 group-hover:opacity-100 transition duration-500" data-alt="Cosmic galaxy swirl with glowing infinity stones colors" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMsUwIp7gRU8UdrYZazUZx8tFykU8uV2fs96xfS6Z-DZD8qFqnrjYKdwSWjNg_TXzTNP51AewBCPPMhsQgCa7lqY4nUvY2w6bU0qt9cC8gKn0OViEd78CFP95USgnAAyb7Qo9KSfOORimuD4wAbC2AmFujk5rQnq-vNcNaxo2VGWa75xAH5f5MMci4mvZ5phf1w3ojj4botxY838FlcINMNR_ihBrek1xys5kzkksAUkKvIxGzGP2vWj282IW4GdyoMoXPJO3OcVE"/>
+<div class="p-4 bg-gradient-to-t from-background-dark to-transparent">
+<p class="text-sm text-slate-300 line-clamp-2">The remaining Avengers must assemble once more to undo Thanos's actions and restore order to the universe.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation -->
+<footer class="fixed bottom-0 left-0 right-0 z-50 glass-panel border-t border-primary/20">
+<div class="flex items-center justify-around p-2 max-w-md mx-auto">
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined">timeline</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Timeline</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">movie</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Movies</span>
+</a>
+<div class="relative -top-6">
+<button class="size-14 rounded-full bg-primary flex items-center justify-center shadow-[0_0_20px_rgba(215,25,31,0.5)] border-4 border-background-dark">
+<span class="material-symbols-outlined text-white text-3xl">token</span>
+</button>
+</div>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Heroes</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">System</span>
+</a>
+</div>
+</footer>
+<!-- Background Decoration Overlay -->
+<div class="fixed inset-0 pointer-events-none opacity-20 overflow-hidden">
+<div class="absolute top-1/4 -left-12 w-64 h-64 bg-primary rounded-full blur-[120px]"></div>
+<div class="absolute bottom-1/4 -right-12 w-64 h-64 bg-accent-cyan rounded-full blur-[120px]"></div>
+<div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(circle, white 1px, transparent 1px); background-size: 50px 50px;"></div>
+</div>
+</body></html>

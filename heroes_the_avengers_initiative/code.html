@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d7191f",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#1a0a0a",
+                        "accent-blue": "#00d4ff",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .hud-border {
+            position: relative;
+            border: 1px solid rgba(215, 25, 31, 0.3);
+        }
+        .hud-border::before {
+            content: '';
+            position: absolute;
+            top: -1px; left: -1px; width: 10px; height: 10px;
+            border-top: 2px solid #d7191f; border-left: 2px solid #d7191f;
+        }
+        .hud-border::after {
+            content: '';
+            position: absolute;
+            bottom: -1px; right: -1px; width: 10px; height: 10px;
+            border-bottom: 2px solid #00d4ff; border-right: 2px solid #00d4ff;
+        }
+        .glass-panel {
+            background: linear-gradient(135deg, rgba(215, 25, 31, 0.1) 0%, rgba(0, 212, 255, 0.05) 100%);
+            backdrop-filter: blur(10px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<!-- Header Section -->
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/20">
+<div class="flex items-center justify-between p-4">
+<span class="material-symbols-outlined text-primary">menu</span>
+<h1 class="text-xl font-bold tracking-tighter uppercase italic">
+<span class="text-primary">Avengers</span> <span class="text-slate-400">Dossier</span>
+</h1>
+<div class="size-8 rounded-full bg-primary/20 flex items-center justify-center border border-primary/50">
+<span class="material-symbols-outlined text-sm text-primary">person</span>
+</div>
+</div>
+<!-- Search & Filter -->
+<div class="px-4 pb-4">
+<div class="relative group">
+<div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-primary/60">search</span>
+</div>
+<input class="block w-full pl-10 pr-3 py-2 border border-primary/30 rounded-lg bg-background-dark/50 text-slate-100 placeholder-primary/40 focus:ring-1 focus:ring-primary focus:border-primary transition-all duration-300" placeholder="LOCATE ASSET..." type="text"/>
+</div>
+<div class="flex gap-2 mt-4 overflow-x-auto no-scrollbar pb-1">
+<button class="px-4 py-1 rounded-full bg-primary text-white text-xs font-bold uppercase whitespace-nowrap">All Assets</button>
+<button class="px-4 py-1 rounded-full bg-background-dark border border-primary/30 text-primary/70 text-xs font-bold uppercase whitespace-nowrap">Enhanced</button>
+<button class="px-4 py-1 rounded-full bg-background-dark border border-primary/30 text-primary/70 text-xs font-bold uppercase whitespace-nowrap">Tech-Based</button>
+<button class="px-4 py-1 rounded-full bg-background-dark border border-primary/30 text-primary/70 text-xs font-bold uppercase whitespace-nowrap">Cosmic</button>
+</div>
+</div>
+</header>
+<!-- Main Gallery -->
+<main class="flex-1 p-4">
+<div class="mb-4 flex items-center justify-between">
+<h2 class="text-xs font-bold text-primary tracking-[0.2em] uppercase">Active Personnel</h2>
+<span class="text-[10px] text-accent-blue font-mono animate-pulse">S.H.I.E.L.D. ENCRYPTED</span>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<!-- Iron Man Card -->
+<div class="hud-border glass-panel rounded-lg overflow-hidden flex flex-col group active:scale-95 transition-transform">
+<div class="aspect-[3/4] relative overflow-hidden">
+<img class="object-cover w-full h-full grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="Iron Man in high tech red and gold armor with glowing reactor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEs0RuFypQFnBKqWaYJxQv3dmBVYPYYlIFfrQoiKUNjdIpY9nYqRUUXSmv95FOnRgKehK-xQ8sFriGfwbQjcpbVevAYi6pcqAFvBIpAnIwBE9CxQIneELPpxi4LDgvQq2YN0U5xgEC4Kjo2JtpgbvAYJ3z1Uwy7eOnSmfvbrw5iXAhRFS5rdawjAlZMUmC-kWPmO2_Cw4mU_lVLTW42OrgipG4sOrbERMON5io_x-TmEd5iSTTCAMGjePIloIgUvCF5LEhA9zCpd8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent"></div>
+<div class="absolute top-2 right-2 flex flex-col gap-1 items-end">
+<span class="text-[8px] bg-primary/80 text-white px-1 font-mono">PWR: 98%</span>
+<div class="w-8 h-1 bg-slate-800 rounded-full overflow-hidden">
+<div class="bg-accent-blue h-full w-[90%]"></div>
+</div>
+</div>
+</div>
+<div class="p-3 bg-background-dark/90">
+<h3 class="font-bold text-sm text-slate-100 uppercase tracking-wide">Iron Man</h3>
+<p class="text-[10px] text-primary font-mono italic">Tony Stark</p>
+<div class="mt-2 flex justify-between items-center text-[8px] text-slate-400 font-mono">
+<span>TECH-S3</span>
+<span class="text-accent-blue">VIEW FILE</span>
+</div>
+</div>
+</div>
+<!-- Captain America Card -->
+<div class="hud-border glass-panel rounded-lg overflow-hidden flex flex-col group active:scale-95 transition-transform">
+<div class="aspect-[3/4] relative overflow-hidden">
+<img class="object-cover w-full h-full grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="Captain America holding vibranium shield in battle stance" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvYze25w-k-RWfKIMJM1x9wy2xo2UFwgfILxB--t62RooOQqxSf_u2PCba3zRWn4_izyby-EyTqIxr9fAOAExN3CWb0ZymUFU702sz-SAz6xRP5PXk1zWb9rPF3HqV-WZ913ZsP4O4P8B2E3kM-TndTyNeHMLiXeHxf_XTJgYG4HAQURoBf7zetPZRg2CeVwDjS4Ur79O3oL-yQnQ_vFVwjyUzYH2PGtTJjyA8g_J5PfEGkQ1rr2Ru8vlQzFQF4ViN9oXRTSPchbk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent"></div>
+<div class="absolute top-2 right-2 flex flex-col gap-1 items-end">
+<span class="text-[8px] bg-primary/80 text-white px-1 font-mono">LDR: MAX</span>
+<div class="w-8 h-1 bg-slate-800 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[100%]"></div>
+</div>
+</div>
+</div>
+<div class="p-3 bg-background-dark/90">
+<h3 class="font-bold text-sm text-slate-100 uppercase tracking-wide">Cap America</h3>
+<p class="text-[10px] text-primary font-mono italic">Steve Rogers</p>
+<div class="mt-2 flex justify-between items-center text-[8px] text-slate-400 font-mono">
+<span>SOLDIER-S1</span>
+<span class="text-accent-blue">VIEW FILE</span>
+</div>
+</div>
+</div>
+<!-- Thor Card -->
+<div class="hud-border glass-panel rounded-lg overflow-hidden flex flex-col group active:scale-95 transition-transform">
+<div class="aspect-[3/4] relative overflow-hidden">
+<img class="object-cover w-full h-full grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="Thor Odinson with lightning crackling around him holding Mjolnir" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUM2yApXTXQv2XYizGhyVtGcOQhzxno84oCCNUhyMIIkX7tPWiUxqOiDTpRF2q4klqhQvbB6lRj677MmwcD8yElxtXD-pnQj64HgfPCNmm7UTjpZjtjH0L26mWscDk_eeijSHfhGXw4EmnuvoCkzEC9hOh6y7BSs5zw65bdMlV57D6YX1BwcCuHhjFsYKIFptQY0Kol6hNRzO62KvNoYsI8B2aXKLcr3k6z1c02Xlc1E5rXjMOgC5-Vn5Ta5fNSbg5UlhFmNVRToM"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent"></div>
+<div class="absolute top-2 right-2 flex flex-col gap-1 items-end">
+<span class="text-[8px] bg-primary/80 text-white px-1 font-mono">STR: GOD</span>
+<div class="w-8 h-1 bg-slate-800 rounded-full overflow-hidden">
+<div class="bg-accent-blue h-full w-[95%]"></div>
+</div>
+</div>
+</div>
+<div class="p-3 bg-background-dark/90">
+<h3 class="font-bold text-sm text-slate-100 uppercase tracking-wide">Thor</h3>
+<p class="text-[10px] text-primary font-mono italic">Odinson</p>
+<div class="mt-2 flex justify-between items-center text-[8px] text-slate-400 font-mono">
+<span>COSMIC-S4</span>
+<span class="text-accent-blue">VIEW FILE</span>
+</div>
+</div>
+</div>
+<!-- Hulk Card -->
+<div class="hud-border glass-panel rounded-lg overflow-hidden flex flex-col group active:scale-95 transition-transform">
+<div class="aspect-[3/4] relative overflow-hidden">
+<img class="object-cover w-full h-full grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="The Incredible Hulk roaring with green muscles bulging" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMxSmnzQetyuZ0z0h1QDiD4RRrg1p8yNMSEVDDOI-o-dY81PjvgsCUHw0Krc0kgRzNYSTRgwJyOdheCVj5k15ZpsOxMl1a12b5HLp8Qr14jLwMtU-8m5llcdhdxkdXzC1o5aIr5jvIw-0OV92zeDbx9YhnwpzRnjMcBg1ZWLHWFWU9LscKGPDw8oXlANo3vsfn-YT4_CV23ur5iyn9jaalzKVxPqSC786cjkCHy5pHW6cA2IC6FYi7rJRljY3t9yScAU5Wxu8IOdY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent"></div>
+<div class="absolute top-2 right-2 flex flex-col gap-1 items-end">
+<span class="text-[8px] bg-primary/80 text-white px-1 font-mono">RAGE: HI</span>
+<div class="w-8 h-1 bg-slate-800 rounded-full overflow-hidden">
+<div class="bg-red-500 h-full w-[85%]"></div>
+</div>
+</div>
+</div>
+<div class="p-3 bg-background-dark/90">
+<h3 class="font-bold text-sm text-slate-100 uppercase tracking-wide">The Hulk</h3>
+<p class="text-[10px] text-primary font-mono italic">Bruce Banner</p>
+<div class="mt-2 flex justify-between items-center text-[8px] text-slate-400 font-mono">
+<span>GAMMA-S5</span>
+<span class="text-accent-blue">VIEW FILE</span>
+</div>
+</div>
+</div>
+<!-- Black Widow Card -->
+<div class="hud-border glass-panel rounded-lg overflow-hidden flex flex-col group active:scale-95 transition-transform">
+<div class="aspect-[3/4] relative overflow-hidden">
+<img class="object-cover w-full h-full grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="Black Widow in black tactical suit with batons" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJ3KNKqBBoE8z0_YpRmRzYoF_T-ofwI58jNEXKcm5aLZw8H1e7MWDWQUwygK75xbUwK1oO4eK1ASe8Cxdvaj9rzwV79Ih1mVPMxSo7FlZ2t0r9GQI_c0MiumrMkIZeYO-adA6vaMWAsnUfPn8wHIHM3RPTk7sIZ8kkk5zAVhlBMtAOF9pd2SxDoRN4dEpJrWCOe2OHgIX4AgfUx60duPyJJAjM3Qbtq0crHdawxcnlkMTJ1iGYlHQb_opLkOBNLtDnX70sDb7PqUY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent"></div>
+<div class="absolute top-2 right-2 flex flex-col gap-1 items-end">
+<span class="text-[8px] bg-primary/80 text-white px-1 font-mono">INT: 99%</span>
+<div class="w-8 h-1 bg-slate-800 rounded-full overflow-hidden">
+<div class="bg-accent-blue h-full w-[99%]"></div>
+</div>
+</div>
+</div>
+<div class="p-3 bg-background-dark/90">
+<h3 class="font-bold text-sm text-slate-100 uppercase tracking-wide">Black Widow</h3>
+<p class="text-[10px] text-primary font-mono italic">Natasha Romanoff</p>
+<div class="mt-2 flex justify-between items-center text-[8px] text-slate-400 font-mono">
+<span>SPY-S2</span>
+<span class="text-accent-blue">VIEW FILE</span>
+</div>
+</div>
+</div>
+<!-- Hawkeye Card -->
+<div class="hud-border glass-panel rounded-lg overflow-hidden flex flex-col group active:scale-95 transition-transform">
+<div class="aspect-[3/4] relative overflow-hidden">
+<img class="object-cover w-full h-full grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="Hawkeye aiming a high tech bow with arrow ready" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCM7mfvx286lYBCHGI5QhduuihFcNVANguij076kPFdytt6j0WD-bDiLCqEWK5PTJA0RTZa4JobXbDbucztM_Z_WMGpBV3DDym9yRr7hbx1bHuLERbxqeNgAu8FSEgwId-kg64lnD_ZbjyZ3hs8JHtK_4l31B89Yvo_foDZNSOExT4IMv-TlXN2kyac8BWeRDNM3T_GUKRuSt_8Q0sRWAAtUPaeBxT5tovYMhn4axpueb8Qr6Do6xqG6038DUG1nRPH8cTe6usjg-0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent"></div>
+<div class="absolute top-2 right-2 flex flex-col gap-1 items-end">
+<span class="text-[8px] bg-primary/80 text-white px-1 font-mono">ACC: 100%</span>
+<div class="w-8 h-1 bg-slate-800 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[100%]"></div>
+</div>
+</div>
+</div>
+<div class="p-3 bg-background-dark/90">
+<h3 class="font-bold text-sm text-slate-100 uppercase tracking-wide">Hawkeye</h3>
+<p class="text-[10px] text-primary font-mono italic">Clint Barton</p>
+<div class="mt-2 flex justify-between items-center text-[8px] text-slate-400 font-mono">
+<span>SPY-S2</span>
+<span class="text-accent-blue">VIEW FILE</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer Padding -->
+<div class="h-20"></div>
+</main>
+<!-- Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 bg-background-dark/95 border-t border-primary/30 px-6 py-2 flex items-center justify-between z-50">
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined">grid_view</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Gallery</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500" href="#">
+<span class="material-symbols-outlined">target</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Missions</span>
+</a>
+<div class="size-14 -mt-8 rounded-full bg-primary border-4 border-background-dark flex items-center justify-center shadow-[0_0_15px_rgba(215,25,31,0.5)]">
+<span class="material-symbols-outlined text-white text-3xl">shield</span>
+</div>
+<a class="flex flex-col items-center gap-1 text-slate-500" href="#">
+<span class="material-symbols-outlined">info</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Intel</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Admin</span>
+</a>
+</nav>
+<!-- Scanline Effect Overlay -->
+<div class="fixed inset-0 pointer-events-none opacity-[0.03] overflow-hidden">
+<div class="w-full h-full bg-[repeating-linear-gradient(0deg,rgba(255,255,255,0)_0px,rgba(255,255,255,0)_1px,rgba(255,255,255,1)_2px,rgba(255,255,255,1)_3px)] bg-[length:100%_4px]"></div>
+</div>
+</body></html>
